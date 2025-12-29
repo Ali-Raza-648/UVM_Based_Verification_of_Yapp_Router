@@ -1,0 +1,160 @@
+----------------------------------------------------------------
+CDNS-UVM-1.1d (23.09-s006)
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test yapp_012_test...
+UVM_INFO router_test_lib.sv(13) @ 0: uvm_test_top [MSG] build phase of test (uvm_test) is being executed
+UVM_INFO router_tb.sv(22) @ 0: uvm_test_top.tb [MSG] build phase of the testbench (uvm_env) is being executed
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(68) @ 0: uvm_test_top.tb.ch0.rx_agent.monitor [NOCOV] Coverage not enabled for: uvm_test_top.tb.ch0.rx_agent.monitor
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(68) @ 0: uvm_test_top.tb.ch1.rx_agent.monitor [NOCOV] Coverage not enabled for: uvm_test_top.tb.ch1.rx_agent.monitor
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(68) @ 0: uvm_test_top.tb.ch2.rx_agent.monitor [NOCOV] Coverage not enabled for: uvm_test_top.tb.ch2.rx_agent.monitor
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------------
+Name                           Type                       Size  Value     
+--------------------------------------------------------------------------
+uvm_test_top                   yapp_012_test              -     @2863     
+  tb                           router_tb                  -     @2937     
+    ch0                        channel_env                -     @3046     
+      rx_agent                 channel_rx_agent           -     @3213     
+        driver                 channel_rx_driver          -     @3972     
+          rsp_port             uvm_analysis_port          -     @4071     
+          seq_item_port        uvm_seq_item_pull_port     -     @4022     
+          channel_id           integral                   32    'h0       
+        monitor                channel_rx_monitor         -     @3246     
+          item_collected_port  uvm_analysis_port          -     @3301     
+          channel_id           integral                   32    'h0       
+          checks_enable        integral                   1     'h1       
+          coverage_enable      integral                   1     'h1       
+        sequencer              channel_rx_sequencer       -     @3332     
+          rsp_export           uvm_analysis_export        -     @3391     
+          seq_item_export      uvm_seq_item_pull_imp      -     @3941     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+        is_active              uvm_active_passive_enum    1     UVM_ACTIVE
+      channel_id               integral                   32    'h0       
+      checks_enable            integral                   1     'h1       
+      coverage_enable          integral                   1     'h1       
+    ch1                        channel_env                -     @3076     
+      rx_agent                 channel_rx_agent           -     @4127     
+        driver                 channel_rx_driver          -     @4865     
+          rsp_port             uvm_analysis_port          -     @4960     
+          seq_item_port        uvm_seq_item_pull_port     -     @4912     
+          channel_id           integral                   32    'h1       
+        monitor                channel_rx_monitor         -     @4161     
+          item_collected_port  uvm_analysis_port          -     @4210     
+          channel_id           integral                   32    'h1       
+          checks_enable        integral                   1     'h1       
+          coverage_enable      integral                   1     'h1       
+        sequencer              channel_rx_sequencer       -     @4240     
+          rsp_export           uvm_analysis_export        -     @4295     
+          seq_item_export      uvm_seq_item_pull_imp      -     @4835     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+        is_active              uvm_active_passive_enum    1     UVM_ACTIVE
+      channel_id               integral                   32    'h1       
+      checks_enable            integral                   1     'h1       
+      coverage_enable          integral                   1     'h1       
+    ch2                        channel_env                -     @3106     
+      rx_agent                 channel_rx_agent           -     @5013     
+        driver                 channel_rx_driver          -     @5751     
+          rsp_port             uvm_analysis_port          -     @5846     
+          seq_item_port        uvm_seq_item_pull_port     -     @5798     
+          channel_id           integral                   32    'h2       
+        monitor                channel_rx_monitor         -     @5047     
+          item_collected_port  uvm_analysis_port          -     @5096     
+          channel_id           integral                   32    'h2       
+          checks_enable        integral                   1     'h1       
+          coverage_enable      integral                   1     'h1       
+        sequencer              channel_rx_sequencer       -     @5126     
+          rsp_export           uvm_analysis_export        -     @5181     
+          seq_item_export      uvm_seq_item_pull_imp      -     @5721     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+        is_active              uvm_active_passive_enum    1     UVM_ACTIVE
+      channel_id               integral                   32    'h2       
+      checks_enable            integral                   1     'h1       
+      coverage_enable          integral                   1     'h1       
+    clk_rst                    clock_and_reset_env        -     @3168     
+      agent                    clock_and_reset_agent      -     @5898     
+        driver                 clock_and_reset_driver     -     @5929     
+          rsp_port             uvm_analysis_port          -     @6030     
+          seq_item_port        uvm_seq_item_pull_port     -     @5979     
+        sequencer              clock_and_reset_sequencer  -     @6061     
+          rsp_export           uvm_analysis_export        -     @6119     
+          seq_item_export      uvm_seq_item_pull_imp      -     @6667     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+    hbus                       hbus_env                   -     @3136     
+      masters[0]               hbus_master_agent          -     @6802     
+        driver                 hbus_master_driver         -     @7471     
+          rsp_port             uvm_analysis_port          -     @7570     
+          seq_item_port        uvm_seq_item_pull_port     -     @7521     
+          random_delay         integral                   1     'h0       
+          master_id            integral                   32    'h0       
+        sequencer              hbus_master_sequencer      -     @6837     
+          rsp_export           uvm_analysis_export        -     @6892     
+          seq_item_export      uvm_seq_item_pull_imp      -     @7440     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+        monitor                hbus_monitor               -     @6717     
+        is_active              uvm_active_passive_enum    1     UVM_ACTIVE
+        master_id              integral                   32    'h0       
+      monitor                  hbus_monitor               -     @6717     
+        item_collected_port    uvm_analysis_port          -     @6768     
+        checks_enable          integral                   1     'h1       
+        coverage_enable        integral                   1     'h1       
+      num_masters              integral                   32    'h1       
+      num_slaves               integral                   32    'h0       
+      checks_enable            integral                   1     'h1       
+      coverage_enable          integral                   1     'h1       
+    uvc_env                    yapp_env                   -     @3016     
+      agent                    yapp_tx_agent              -     @7622     
+        driver                 yapp_tx_driver             -     @7684     
+          rsp_port             uvm_analysis_port          -     @7784     
+          seq_item_port        uvm_seq_item_pull_port     -     @7733     
+        monitor                yapp_tx_monitor            -     @7654     
+        sequencer              yapp_tx_sequencer          -     @7815     
+          rsp_export           uvm_analysis_export        -     @7873     
+          seq_item_export      uvm_seq_item_pull_imp      -     @8421     
+          arbitration_queue    array                      0     -         
+          lock_queue           array                      0     -         
+          num_last_reqs        integral                   32    'd1       
+          num_last_rsps        integral                   32    'd1       
+        is_active              uvm_active_passive_enum    1     UVM_ACTIVE
+--------------------------------------------------------------------------
+
+UVM_INFO ../../yapp/sv/yapp_tx_driver.sv(31) @ 0: uvm_test_top.tb.uvc_env.agent.driver [yapp_tx_driver] simulation starts for: uvm_test_top.tb.uvc_env.agent.driver
+UVM_INFO ../../yapp/sv/yapp_tx_monitor.sv(50) @ 0: uvm_test_top.tb.uvc_env.agent.monitor [yapp_tx_monitor] simulation starts for: uvm_test_top.tb.uvc_env.agent.monitor
+UVM_INFO ../../yapp/sv/yapp_tx_sequencer.sv(9) @ 0: uvm_test_top.tb.uvc_env.agent.sequencer [yapp_tx_sequencer] simulation starts for: uvm_test_top.tb.uvc_env.agent.sequencer
+UVM_INFO ../../yapp/sv/yapp_tx_agent.sv(41) @ 0: uvm_test_top.tb.uvc_env.agent [yapp_tx_agent] simulation starts for: uvm_test_top.tb.uvc_env.agent
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(109) @ 0: uvm_test_top.tb.ch2.rx_agent.monitor [channel_rx_monitor] Inside the run() phase
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(109) @ 0: uvm_test_top.tb.ch1.rx_agent.monitor [channel_rx_monitor] Inside the run() phase
+UVM_INFO ../../channel/sv/channel_rx_monitor.sv(109) @ 0: uvm_test_top.tb.ch0.rx_agent.monitor [channel_rx_monitor] Inside the run() phase
+UVM_INFO ../../yapp/sv/yapp_tx_seqs.sv(21) @ 0: uvm_test_top.tb.uvc_env.agent.sequencer@@yapp_012_seq [yapp_012_seq] raise objection
+UVM_INFO ../../yapp/sv/yapp_tx_seqs.sv(99) @ 0: uvm_test_top.tb.uvc_env.agent.sequencer@@yapp_012_seq [yapp_012_seq] In 

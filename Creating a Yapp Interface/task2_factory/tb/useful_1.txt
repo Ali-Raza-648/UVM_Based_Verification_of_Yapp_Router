@@ -1,0 +1,4 @@
+TOOL:	xrun(64)	23.09-s006: Started on Nov 07, 2025 at 18:03:07 PKT
+xrun(64): 23.09-s006: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+xrun: *SE,BDOPT: Unknown option -.
+TOOL:	xrun(64)	23.09-s006: Exiting on Nov 07, 2025 at 18:03:07 PKT  (total: 00:00:00)

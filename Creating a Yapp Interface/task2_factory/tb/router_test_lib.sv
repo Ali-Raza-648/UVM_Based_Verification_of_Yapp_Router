@@ -1,0 +1,67 @@
+class base_test extends uvm_test;
+
+    `uvm_component_utils(base_test)
+
+    router_tb tb;
+
+    function new(string name, uvm_component parent);
+        super.new(name,parent);
+    endfunction
+
+    function void build_phase(uvm_phase phase);
+        super.build_phase(phase);
+        `uvm_info("MSG", "build phase of test (uvm_test) is being executed", UVM_HIGH)
+        //uvm_config_wrapper::set(this, "tb.uvc_env.agent.sequencer.run_phase","default_sequence",yapp_5_packets::get_type());
+        uvm_config_int::set( this, "*", "recording_detail", 1);
+        tb = router_tb::type_id::create("tb", this);
+    endfunction
+
+    function void end_of_elaboration_phase(uvm_phase phase);
+        uvm_top.print_topology();
+    endfunction
+
+    function void check_phase(uvm_phase phase);
+        check_config_usage();
+    endfunction
+
+endclass
+
+class test2 extends base_test;
+    `uvm_component_utils(test2)
+    function new(string name, uvm_component parent);
+        super.new(name,parent);
+    endfunction
+endclass
+
+class short_packet_test extends base_test;
+
+    `uvm_component_utils(short_packet_test)
+
+    function new(string name, uvm_component parent);
+        super.new(name,parent);
+    endfunction
+
+    function void build_phase(uvm_phase phase);
+        super.build_phase(phase);
+        set_type_override_by_type(yapp_packet::get_type(),short_yapp_packet::get_type());
+        uvm_config_wrapper::set(this, "tb.uvc_env.agent.sequencer.run_phase","default_sequence",yapp_5_packets::get_type());
+    endfunction
+
+endclass
+
+class set_config_test extends base_test;
+
+    `uvm_component_utils(set_config_test)
+
+    function new(string name, uvm_component parent);
+        super.new(name,parent);
+    endfunction
+
+    function void build_phase(uvm_phase phase);
+        super.build_phase(phase);
+        //tb.uvc_env.agent.is_active = UVM_PASSIVE;
+        uvm_config_int::set(this, "tb.uvc_env.agent", "is_active", UVM_PASSIVE);
+        uvm_config_wrapper::set(this, "tb.uvc_env.agent.sequencer.run_phase","default_sequence",yapp_5_packets::get_type());        
+    endfunction
+
+endclass
